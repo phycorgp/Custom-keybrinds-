@@ -1,0 +1,11 @@
+{
+  "geode": "v5.0.0",
+  "gd": {
+    "android": "2.2074"
+  },
+  "id": "phyco.custom-keybinds",
+  "name": "Custom Keybinds",
+  "version": "v0.1.0",
+  "developer": "Phyco",
+  "description": "Custom physical keyboard bindings for Geometry Dash on Android."
+}
